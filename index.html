@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slaid Kesultanan Melayu Melaka</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            color: #334155;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 1.5rem;
+            flex-direction: column;
+            text-align: center;
+        }
+        .slide {
+            display: none;
+            flex-grow: 1;
+            animation: fadeIn 0.8s ease-in-out;
+            max-width: 800px;
+            width: 100%;
+            padding: 2.5rem;
+            background-color: rgba(255, 255, 255, 0.85); /* Slightly transparent background */
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .slide.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .fullscreen-btn {
+            background-color: #10b981;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            font-weight: bold;
+            transition-property: background-color;
+            transition-duration: 300ms;
+        }
+        .fullscreen-btn:hover {
+            background-color: #059669;
+        }
+        .slide-image {
+            max-height: 400px;
+            width: auto;
+            border-radius: 1rem;
+            margin: 2rem auto;
+            object-fit: contain;
+        }
+        .loading-text {
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+    </style>
+</head>
+<body class="selection:bg-teal-300 selection:text-teal-900">
+
+    <!-- Slide Content -->
+    <div id="slides-content" class="min-h-[50vh] flex flex-col justify-center items-center">
+
+        <!-- Slaid 1 -->
+        <div class="slide active">
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-center text-teal-700 mb-6">KEGEMILANGAN KESULTANAN MELAYU MELAKA</h1>
+            <p class="text-2xl sm:text-3xl text-center text-gray-600 italic mb-10">Pusat Perdagangan & Penyebaran Islam di Asia Tenggara</p>
+            <img id="image1" src="" alt="Lambang Kesultanan Melayu Melaka" class="slide-image">
+            <div class="space-y-4 text-center">
+                <p class="text-xl sm:text-2xl font-semibold">Tempoh kegemilangan:</p>
+                <p class="text-3xl sm:text-4xl font-bold text-teal-600">Abad ke-15 hingga Awal Abad ke-16</p>
+            </div>
+        </div>
+
+        <!-- Slaid 2 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">LATAR BELAKANG PENUBUHAN</h2>
+            <ul class="list-disc list-inside text-left space-y-6 text-xl sm:text-2xl">
+                <li>Diasaskan oleh **Parameswara** pada akhir abad ke-14.</li>
+                <li>Lokasi strategik di muara **Sungai Melaka**, menghadap Selat Melaka.</li>
+                <li>Menjadi **pelabuhan entrepot** (pusat perdagangan antarabangsa).</li>
+                <li>Asal dari kerajaan Palembang, pengaruh Srivijaya.</li>
+            </ul>
+        </div>
+
+        <!-- Slaid 3 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">KISAH PARAMESWARA</h2>
+            <ul class="list-disc list-inside text-left space-y-4 text-xl sm:text-2xl">
+                <li>Parameswara ialah putera dari Palembang (keturunan Srivijaya).</li>
+                <li>Memerintah Temasik (Singapura) tetapi diusir akibat serangan Majapahit & Siam.</li>
+                <li>Berhijrah ke Muar, kemudian ke Bertam (dekat muara Sungai Melaka).</li>
+                <li>Melihat kawasan strategik, terlindung dari monsun, sesuai untuk pelabuhan.</li>
+                <li>Hikayat: anjing baginda mengejar pelanduk, pelanduk menendang anjing hingga jatuh ke sungai.</li>
+                <li>Parameswara anggap ia petanda keberanian.</li>
+                <li>Menamakan kawasan itu Melaka sempena pokok tempat baginda berteduh.</li>
+            </ul>
+            <img id="image2" src="" alt="Legenda Kancil dan Anjing" class="slide-image">
+        </div>
+
+        <!-- Slaid 4 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">SOALAN 1</h2>
+            <p class="text-2xl sm:text-3xl font-semibold mb-8">Mengapakah Parameswara menamakan kawasan itu Melaka?</p>
+            <ul class="space-y-6 text-xl sm:text-2xl text-left">
+                <li>A) Kerana banyak pokok kelapa</li>
+                <li>B) Kerana terdapat pokok Melaka di situ</li>
+                <li>C) Kerana pelanduk melompat ke sungai</li>
+                <li>D) Kerana ia pelabuhan besar</li>
+            </ul>
+        </div>
+
+        <!-- Slaid 5 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">KEDUDUKAN GEOGRAFI</h2>
+            <ul class="list-disc list-inside text-left space-y-4 text-xl sm:text-2xl">
+                <li>**Pusat Laluan Perdagangan Antarabangsa:** Terletak di tengah laluan maritim yang menghubungkan dunia Timur dan Barat. Ini membolehkan pedagang dari China, India, dan Arab bertemu di sini tanpa perlu berlayar ke hujung benua.</li>
+                <li>**Pelabuhan Semulajadi yang Selamat:** Kedudukan di Selat Melaka yang terlindung dari tiupan angin monsun yang kencang membolehkan kapal berlabuh dengan selamat sepanjang tahun.</li>
+                <li>**Air Laut yang Sesuai:** Air di muara sungai tidak terlalu dalam, memudahkan kapal-kapal besar untuk berlabuh di tepi pantai, sekali gus mempercepatkan proses memunggah dan memuatkan barang.</li>
+                <li>**Pangkalan Persinggahan Penting:** Melaka menjadi tempat rehat strategik bagi pedagang untuk mendapatkan bekalan makanan, air bersih, dan membaiki kapal sebelum meneruskan pelayaran jauh.</li>
+            </ul>
+            <img id="image3" src="" alt="Peta Selat Melaka" class="slide-image">
+        </div>
+
+        <!-- Slaid 6 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">SOALAN 2</h2>
+            <p class="text-2xl sm:text-3xl font-semibold mb-8">Apakah faktor utama Melaka menjadi pusat perdagangan terkenal?</p>
+            <ul class="space-y-6 text-xl sm:text-2xl text-left">
+                <li>A) Sistem pertanian yang luas</li>
+                <li>B) Kedudukan strategik</li>
+                <li>C) Penduduk yang ramai</li>
+                <li>D) Teknologi canggih</li>
+            </ul>
+        </div>
+
+        <!-- Slaid 7 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">STRUKTUR PENTADBIRAN</h2>
+            <ul class="list-disc list-inside text-left space-y-6 text-xl sm:text-2xl">
+                <li>**Pemerintahan beraja:** Sultan ketua tertinggi.</li>
+                <li>**Pembesar Empat Lipatan:** (Bendahara, Penghulu Bendahari, Temenggung, Laksamana).</li>
+                <li>Hierarki pembesar memastikan kelancaran pemerintahan.</li>
+                <li>Undang-undang bertulis seperti **Hukum Kanun Melaka**.</li>
+            </ul>
+        </div>
+
+        <!-- Slaid 8 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">PERANAN SULTAN</h2>
+            <ul class="list-disc list-inside text-left space-y-6 text-xl sm:text-2xl">
+                <li>Ketua agama Islam & ketua kerajaan.</li>
+                <li>Melantik pembesar dan mengawal perdagangan.</li>
+                <li>Menguatkuasakan undang-undang Islam & adat.</li>
+                <li>Melindungi rakyat dan menjaga hubungan diplomatik.</li>
+            </ul>
+        </div>
+
+        <!-- Slaid 9 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">SOALAN 3</h2>
+            <p class="text-2xl sm:text-3xl font-semibold mb-8">Siapakah ketua tertinggi dalam pemerintahan Kesultanan Melaka?</p>
+            <ul class="space-y-6 text-xl sm:text-2xl text-left">
+                <li>A) Bendahara</li>
+                <li>B) Syahbandar</li>
+                <li>C) Sultan</li>
+                <li>D) Laksamana</li>
+            </ul>
+        </div>
+
+        <!-- Slaid 10 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">PERDAGANGAN ANTARABANGSA</h2>
+            <ul class="list-disc list-inside text-left space-y-6 text-xl sm:text-2xl">
+                <li>Melaka sebagai **pelabuhan entrepot utama** Asia Tenggara.</li>
+                <li>Pedagang dari China, India, Arab, dan Nusantara.</li>
+                <li>Barangan dagangan utama: rempah, emas, timah, kain sutera, porselin.</li>
+                <li>Peraturan perdagangan yang sistematik meningkatkan kepercayaan pedagang.</li>
+            </ul>
+            <img id="image4" src="" alt="Kapal-kapal Dagang di Pelabuhan Melaka" class="slide-image">
+        </div>
+
+        <!-- Slaid 11 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">PERANAN SYAHBANDAR</h2>
+            <ul class="list-disc list-inside text-left space-y-6 text-xl sm:text-2xl">
+                <li>Mengurus dan menyelia pelabuhan.</li>
+                <li>Mengutip cukai & mengawal keselamatan perdagangan.</li>
+                <li>Mengurus pedagang asing mengikut suku bangsa.</li>
+                <li>Menyelesaikan pertikaian perdagangan.</li>
+            </ul>
+        </div>
+
+        <!-- Slaid 12 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">SOALAN 4</h2>
+            <p class="text-2xl sm:text-3xl font-semibold mb-8">Siapakah pembesar yang mengurus pelabuhan dan perdagangan?</p>
+            <ul class="space-y-6 text-xl sm:text-2xl text-left">
+                <li>A) Temenggung</li>
+                <li>B) Syahbandar</li>
+                <li>C) Bendahara</li>
+                <li>D) Laksamana</li>
+            </ul>
+        </div>
+
+        <!-- Slaid 13 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">PENYEBARAN ISLAM</h2>
+            <ul class="list-disc list-inside text-left space-y-6 text-xl sm:text-2xl">
+                <li>Sultan dan pembesar menerima Islam.</li>
+                <li>Menjadi pusat dakwah Islam di Nusantara.</li>
+                <li>Peranan ulama, pedagang & perkahwinan diraja menyebarkan Islam.</li>
+                <li>Melaka menjadi contoh kerajaan Islam yang berpengaruh.</li>
+            </ul>
+            <img id="image5" src="" alt="Seni Bina Masjid dan Istana Unik" class="slide-image">
+        </div>
+
+        <!-- Slaid 14 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">KEGIATAN BUDAYA</h2>
+            <ul class="list-disc list-inside text-left space-y-6 text-xl sm:text-2xl">
+                <li>**Bahasa Melayu** menjadi **lingua franca** (bahasa perantara).</li>
+                <li>Karya sastera seperti **Sulalatus Salatin** ditulis.</li>
+                <li>Adat istiadat istana diperkaya dengan unsur Islam.</li>
+                <li>Seni bina masjid & istana yang unik.</li>
+            </ul>
+        </div>
+
+        <!-- Slaid 15 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">SISTEM PERTAHANAN</h2>
+            <ul class="list-disc list-inside text-left space-y-6 text-xl sm:text-2xl">
+                <li>Angkatan laut kuat dipimpin **Laksamana** (contoh: Hang Tuah).</li>
+                <li>Kota Melaka dilengkapi kubu & meriam.</li>
+                <li>Pertahanan laut mengawal laluan kapal dagang.</li>
+                <li>Temenggung menjaga keselamatan darat.</li>
+            </ul>
+            <img id="image6" src="" alt="Pahlawan Hang Tuah" class="slide-image">
+        </div>
+
+        <!-- Slaid 16 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">SOALAN 5</h2>
+            <p class="text-2xl sm:text-3xl font-semibold mb-8">Siapakah tokoh terkenal angkatan laut Melaka?</p>
+            <ul class="space-y-6 text-xl sm:text-2xl text-left">
+                <li>A) Hang Tuah</li>
+                <li>B) Tun Perak</li>
+                <li>C) Afonso de Albuquerque</li>
+                <li>D) Parameswara</li>
+            </ul>
+        </div>
+
+        <!-- Slaid 17 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">KEJATUHAN KESULTANAN</h2>
+            <ul class="list-disc list-inside text-left space-y-6 text-xl sm:text-2xl">
+                <li>Serangan **Portugis** pada **1511** diketuai Afonso de Albuquerque.</li>
+                <li>Perpecahan dalam kalangan pembesar.</li>
+                <li>Persaingan perdagangan dengan kuasa Barat.</li>
+                <li>Kejatuhan Melaka melemahkan dominasi Melayu di Selat Melaka.</li>
+            </ul>
+            <img id="image7" src="" alt="Benteng dan Meriam Portugis" class="slide-image">
+        </div>
+
+        <!-- Slaid 18 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">SOALAN 6</h2>
+            <p class="text-2xl sm:text-3xl font-semibold mb-8">Tahun berapakah Melaka jatuh ke tangan Portugis?</p>
+            <ul class="space-y-6 text-xl sm:text-2xl text-left">
+                <li>A) 1505</li>
+                <li>B) 1511</li>
+                <li>C) 1520</li>
+                <li>D) 1550</li>
+            </ul>
+        </div>
+
+        <!-- Slaid 19 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">KESAN KEJATUHAN</h2>
+            <ul class="list-disc list-inside text-left space-y-6 text-xl sm:text-2xl">
+                <li>Pedagang & ulama berhijrah ke kerajaan lain (Johor, Perak).</li>
+                <li>Pengaruh politik Melaka berkurangan tetapi adat & undang-undang diteruskan.</li>
+                <li>Penyebaran Islam diteruskan ke seluruh Nusantara.</li>
+                <li>Menjadi asas pembentukan negeri-negeri Melayu baharu.</li>
+            </ul>
+        </div>
+
+        <!-- Slaid 20 -->
+        <div class="slide">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-700 mb-8">KEPENTINGAN KESULTANAN MELAKA</h2>
+            <ul class="list-disc list-inside text-left space-y-6 text-xl sm:text-2xl">
+                <li>Asas sistem pemerintahan negeri-negeri Melayu.</li>
+                <li>Pelopor undang-undang Islam di Asia Tenggara.</li>
+                <li>Membentuk identiti & kebudayaan Melayu-Islam.</li>
+                <li>Menjadi inspirasi bagi kesultanan lain.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Navigasi Butang -->
+    <div class="flex justify-between w-full max-w-lg mt-6">
+        <button id="prevBtn" class="bg-teal-500 text-white font-bold py-2 px-6 rounded-full hover:bg-teal-600 transition-colors duration-300 disabled:bg-gray-400 disabled:cursor-not-allowed">
+            Sebelumnya
+        </button>
+        <button id="nextBtn" class="bg-teal-500 text-white font-bold py-2 px-6 rounded-full hover:bg-teal-600 transition-colors duration-300">
+            Seterusnya
+        </button>
+        <button id="fullscreenBtn" class="bg-teal-500 text-white font-bold py-2 px-6 rounded-full hover:bg-teal-600 transition-colors duration-300">
+            Skrin Penuh
+        </button>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slides = document.querySelectorAll('.slide');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            const fullscreenBtn = document.getElementById('fullscreenBtn');
+            let currentSlide = 0;
+
+            function updateSlides() {
+                slides.forEach((slide, index) => {
+                    slide.classList.remove('active');
+                    if (index === currentSlide) {
+                        slide.classList.add('active');
+                    }
+                });
+                
+                prevBtn.disabled = currentSlide === 0;
+                nextBtn.disabled = currentSlide === slides.length - 1;
+            }
+
+            // Fungsi untuk menguruskan mod skrin penuh
+            function toggleFullscreen() {
+                const docElem = document.documentElement;
+                if (!document.fullscreenElement) {
+                    docElem.requestFullscreen().catch(err => {
+                        console.log(`Error attempting to enable fullscreen: ${err.message}`);
+                    });
+                } else {
+                    document.exitFullscreen();
+                }
+            }
+
+            // Acara klik untuk butang navigasi
+            prevBtn.addEventListener('click', () => {
+                if (currentSlide > 0) {
+                    currentSlide--;
+                    updateSlides();
+                }
+            });
+
+            nextBtn.addEventListener('click', () => {
+                if (currentSlide < slides.length - 1) {
+                    currentSlide++;
+                    updateSlides();
+                }
+            });
+
+            // Acara klik untuk butang skrin penuh
+            fullscreenBtn.addEventListener('click', toggleFullscreen);
+
+            // Acara `keydown` untuk navigasi papan kekunci
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowRight' || e.key === 'd') {
+                    nextBtn.click();
+                } else if (e.key === 'ArrowLeft' || e.key === 'a') {
+                    prevBtn.click();
+                } else if (e.key === 'f') {
+                    toggleFullscreen();
+                }
+            });
+
+            updateSlides();
+
+            // === FUNGSI GENERASI IMEJ ===
+            const imagesToGenerate = [
+                { id: 'image1', prompt: 'a traditional royal emblem of a historical Malay sultanate, artistic, golden with intricate patterns, on a dark background' },
+                { id: 'image2', prompt: 'A legendary scene in a dense forest, a small, cunning mousedeer is bravely kicking a large dog into a river. The style is classic Malaysian folklore art.' },
+                { id: 'image3', prompt: 'An old, historical map of the Strait of Malacca, showing trade routes and ports in the 15th century, with vintage parchment texture.' },
+                { id: 'image4', prompt: 'A busy historical port scene in Malacca during the 15th century, with various merchant ships from different parts of Asia like Chinese junks and Indian dhows, all anchored at a bustling harbor.' },
+                { id: 'image5', prompt: 'A beautiful historical mosque and a wooden palace with unique and intricate Malay-Islamic architecture, with lush tropical trees and a clear sky.' },
+                { id: 'image6', prompt: 'A powerful and noble Malay warrior, reminiscent of the legend of Hang Tuah, dressed in traditional attire and holding a kris, standing in a regal pose.' },
+                { id: 'image7', prompt: 'A majestic historical fortress with tall stone walls and a few large cannons, representing the Portuguese presence in Malacca in 1511.' }
+            ];
+
+            const apiKey = ""; // API key will be provided by Canvas runtime.
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/imagen-3.0-generate-002:predict?key=${apiKey}`;
+
+            // Fungsi untuk menguruskan backoff eksponen
+            const exponentialBackoff = async (fn, retries = 5, delay = 1000) => {
+                try {
+                    return await fn();
+                } catch (error) {
+                    if (retries > 0) {
+                        console.log(`Retrying in ${delay}ms...`);
+                        await new Promise(res => setTimeout(res, delay));
+                        return exponentialBackoff(fn, retries - 1, delay * 2);
+                    } else {
+                        throw error;
+                    }
+                }
+            };
+
+            const generateAndSetImage = async (imageElement, prompt) => {
+                try {
+                    // Tunjukkan status memuatkan
+                    imageElement.classList.add('loading-text');
+                    imageElement.alt = "Memuatkan imej...";
+                    
+                    const payload = {
+                        instances: [{ prompt: prompt }],
+                        parameters: { "sampleCount": 1 }
+                    };
+
+                    const fetchFn = async () => {
+                        const response = await fetch(apiUrl, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify(payload)
+                        });
+                        if (!response.ok) {
+                            throw new Error(`HTTP error! status: ${response.status}`);
+                        }
+                        return await response.json();
+                    };
+
+                    const result = await exponentialBackoff(fetchFn);
+
+                    if (result.predictions && result.predictions.length > 0 && result.predictions[0].bytesBase64Encoded) {
+                        const base64Data = result.predictions[0].bytesBase64Encoded;
+                        const imageUrl = `data:image/png;base64,${base64Data}`;
+                        imageElement.src = imageUrl;
+                        imageElement.alt = prompt; // Kembalikan alt asal
+                    } else {
+                        console.error('Tiada data imej dalam respons.');
+                        imageElement.src = `https://placehold.co/400x200/CCCCCC/666666?text=Gagal+Jana+Imej`;
+                        imageElement.alt = 'Imej gagal dijana.';
+                    }
+                } catch (error) {
+                    console.error('Gagal menjana imej:', error);
+                    imageElement.src = `https://placehold.co/400x200/CCCCCC/666666?text=Gagal+Jana+Imej`;
+                    imageElement.alt = 'Imej gagal dijana.';
+                } finally {
+                    imageElement.classList.remove('loading-text');
+                }
+            };
+
+            // Jana semua imej
+            imagesToGenerate.forEach(item => {
+                const imageElement = document.getElementById(item.id);
+                if (imageElement) {
+                    generateAndSetImage(imageElement, item.prompt);
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
+
